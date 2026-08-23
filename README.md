@@ -22,16 +22,16 @@ The goal of the project is to identify:
 The project uses the **Sales schema** from AdventureWorks2022, complemented by key dimension tables to enable a complete business analysis.
 
 ### **Fact Table**
-- **SalesOrderDetail** – granular sales transactions  
-- **SalesOrderHeader** – order-level information  
+- **SalesOrderDetail** - granular sales transactions  
+- **SalesOrderHeader** - order-level information  
 
 ### **Dimension Tables**
-- **Customer** – customer profiles and demographics  
-- **Person** – customer names and contact details  
-- **Product** – product-level attributes  
-- **ProductCategory** – high-level product grouping  
-- **ProductSubcategory** – detailed product segmentation  
-- **SalesTerritory** – geographic sales regions  
+- **Customer** - customer profiles and demographics  
+- **Person** - customer names and contact details  
+- **Product** - product-level attributes  
+- **ProductCategory** - high-level product grouping  
+- **ProductSubcategory** - detailed product segmentation  
+- **SalesTerritory** - geographic sales regions  
 
 These tables were selected because they provide a complete view of the sales lifecycle:  
 **customer → product → order → territory → performance over time**.
@@ -129,7 +129,7 @@ Based on the measures and visuals:
 
 ---
 
-## 🧩 Skills Demonstrated
+##  Skills Demonstrated
 This project highlights core competencies expected from a **Data Analyst / Business Analyst**:
 
 - SQL data extraction  
